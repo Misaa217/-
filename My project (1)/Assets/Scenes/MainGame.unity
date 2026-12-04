@@ -181,6 +181,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9bfde51de6e6002478af535fd277891e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1556080036}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9bfde51de6e6002478af535fd277891e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1556080037}
   m_SourcePrefab: {fileID: 100100000, guid: 9bfde51de6e6002478af535fd277891e, type: 3}
 --- !u!4 &51056381 stripped
 Transform:
@@ -1181,6 +1184,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BirdMovement
   moveSpeed: 3
+--- !u!95 &1556080037
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1556080035}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 34f30712d30697648b80843f9e09934c, type: 3}
+  m_Controller: {fileID: 9100000, guid: 4187de6ca43879b4c9524310ffceb16f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1670659203
 GameObject:
   m_ObjectHideFlags: 0
