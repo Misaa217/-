@@ -3,8 +3,8 @@ using UnityEngine.InputSystem;
 
 public class BirdMovement : MonoBehaviour
 {
-    [SerializeField]
-    private float moveSpeed = 3.0f;
+    [SerializeField] private float moveSpeed = 3.0f;
+    [SerializeField] private Animator animator;
 
     void Update()
     {
@@ -31,6 +31,7 @@ public class BirdMovement : MonoBehaviour
         }
 
         movement = movement.normalized;
+        animator.SetBool("IsMoving", movement.magnitude > 0f);
 
         transform.position += movement * moveSpeed * Time.deltaTime;
 

@@ -1184,6 +1184,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BirdMovement
   moveSpeed: 3
+  animator: {fileID: 1556080037}
 --- !u!95 &1556080037
 Animator:
   serializedVersion: 7
